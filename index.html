@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>Simulasi Ujian CBT - Pendidikan Pancasila Bab 1 (35 Soal | 40 Menit)</title>
+  <title>Simulasi Ujian CBT - Pendidikan Pancasila Bab 1 &amp; 2 (50 Soal | 60 Menit)</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
     * {
@@ -40,19 +40,19 @@
           <span class="text-xs font-bold uppercase tracking-wider bg-red-900/60 px-3 py-1 rounded-full">Sistem Ujian Ketat (CBT Proctored)</span>
           <span class="text-sm font-semibold">Kurikulum Merdeka • Kelas XI</span>
         </div>
-        <h1 class="text-2xl sm:text-3xl font-extrabold mt-3">Ujian Pendidikan Pancasila — Bab 1</h1>
-        <p class="text-red-100 text-sm mt-1">Materi: Menjiwai Pancasila (Meja Statis, Leitstar Dinamis, Kedudukan &amp; Ideologi Terbuka)</p>
+        <h1 class="text-2xl sm:text-3xl font-extrabold mt-3">Simulasi Ulangan Pancasila — Bab 1 &amp; Bab 2</h1>
+        <p class="text-red-100 text-sm mt-1">Materi: Menjiwai Pancasila &amp; Demokrasi Berdasarkan UUD NRI Tahun 1945</p>
       </div>
 
       <div class="p-6 space-y-5">
         <div class="grid grid-cols-3 gap-3 text-center">
           <div class="bg-slate-50 border border-slate-200 rounded-xl p-3">
-            <div class="text-2xl font-extrabold text-red-700">35</div>
-            <div class="text-xs text-slate-500 font-medium">Pilihan Ganda</div>
+            <div class="text-2xl font-extrabold text-red-700">50</div>
+            <div class="text-xs text-slate-500 font-medium">Pilihan Ganda Acak</div>
           </div>
           <div class="bg-slate-50 border border-slate-200 rounded-xl p-3">
-            <div class="text-2xl font-extrabold text-red-700">40</div>
-            <div class="text-xs text-slate-500 font-medium">Menit Waktu</div>
+            <div class="text-2xl font-extrabold text-red-700">60</div>
+            <div class="text-xs text-slate-500 font-medium">Menit (1 Jam)</div>
           </div>
           <div class="bg-slate-50 border border-slate-200 rounded-xl p-3">
             <div class="text-2xl font-extrabold text-amber-600">Max 2x</div>
@@ -65,7 +65,7 @@
             <span>⚠️</span> PERATURAN KEAMANAN UJIAN (ANTI-KECURANGAN):
           </p>
           <ul class="list-disc pl-5 space-y-1 text-xs sm:text-sm">
-            <li>Ujian berjalan dalam <strong>Mode Layar Penuh (Fullscreen)</strong> dan soal serta opsi diacak otomatis.</li>
+            <li>Ujian berjalan dalam <strong>Mode Layar Penuh (Fullscreen)</strong> dengan <strong>50 soal Bab 1 &amp; Bab 2</strong> serta opsi jawaban yang diacak otomatis.</li>
             <li><strong>Dilarang keluar</strong> dari halaman ujian, berpindah tab, membuka aplikasi lain, <em>split-screen</em>, atau menekan tombol Home/Recent Apps.</li>
             <li>Setiap pelanggaran akan langsung membunyikan <strong>ALARM SIRINE KERAS &amp; GETAR HP</strong> serta mengurangi kesempatan Anda.</li>
             <li>Kesempatan peringatan hanya <strong>2 kali</strong>. Pada pelanggaran <strong>ke-3</strong>, akun ujian Anda akan <strong>DIBLOKIR OTOMATIS</strong> dan tidak dapat melanjutkan ujian.</li>
@@ -93,7 +93,7 @@
         <div class="flex items-center gap-3">
           <div class="bg-red-600 text-white font-extrabold px-2.5 py-1 rounded text-xs tracking-wider">CBT LOCK</div>
           <div>
-            <h2 class="font-bold text-sm sm:text-base leading-tight">Pendidikan Pancasila — Bab 1</h2>
+            <h2 class="font-bold text-sm sm:text-base leading-tight">Pendidikan Pancasila — Bab 1 &amp; Bab 2</h2>
             <p id="display-name" class="text-xs text-slate-300">Peserta: -</p>
           </div>
         </div>
@@ -107,7 +107,7 @@
 
           <!-- Timer -->
           <div id="timer-box" class="bg-slate-800 border border-slate-700 px-3.5 py-1.5 rounded-lg font-mono font-extrabold text-base sm:text-lg text-amber-400">
-            40:00
+            60:00
           </div>
         </div>
       </div>
@@ -118,9 +118,9 @@
       <!-- Kolom Soal -->
       <div class="lg:col-span-8 flex flex-col justify-between bg-white rounded-2xl shadow-sm border border-slate-200 p-5 sm:p-7">
         <div>
-          <div class="flex items-center justify-between border-b border-slate-100 pb-3 mb-5">
-            <span id="question-number-label" class="bg-red-50 text-red-700 font-extrabold px-3.5 py-1.5 rounded-lg text-sm">Soal No. 1 dari 35</span>
-            <span id="question-category" class="text-xs font-semibold text-slate-400 uppercase tracking-wider">Bab 1 • Pancasila</span>
+          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-3 mb-5">
+            <span id="question-number-label" class="bg-red-50 text-red-700 font-extrabold px-3.5 py-1.5 rounded-lg text-sm">Soal No. 1 dari 50</span>
+            <span id="question-category" class="text-xs font-semibold text-slate-500 bg-slate-100 px-3 py-1 rounded-full">Bab 1 • Pancasila</span>
           </div>
 
           <div id="question-text" class="text-base sm:text-lg font-semibold text-slate-800 leading-relaxed whitespace-pre-line mb-6"></div>
@@ -153,10 +153,10 @@
         <div>
           <h3 class="font-bold text-slate-800 text-sm mb-3 flex items-center justify-between">
             <span>Navigasi Nomor Soal</span>
-            <span id="answered-progress" class="text-xs font-bold text-emerald-600">0/35 Terjawab</span>
+            <span id="answered-progress" class="text-xs font-bold text-emerald-600">0/50 Terjawab</span>
           </h3>
 
-          <div id="nav-grid" class="grid grid-cols-5 sm:grid-cols-7 lg:grid-cols-5 gap-2 mb-5"></div>
+          <div id="nav-grid" class="grid grid-cols-5 sm:grid-cols-10 lg:grid-cols-5 gap-1.5 mb-5 max-h-[340px] overflow-y-auto pr-1"></div>
 
           <div class="space-y-1.5 text-xs text-slate-600 border-t border-slate-100 pt-3">
             <div class="flex items-center gap-2"><span class="w-3.5 h-3.5 rounded bg-emerald-600 inline-block"></span> Sudah dijawab</div>
@@ -213,12 +213,12 @@
       <!-- Kartu Skor -->
       <div class="bg-white rounded-2xl shadow-lg border border-slate-200 overflow-hidden">
         <div class="bg-slate-900 text-white p-6 sm:p-8 text-center">
-          <p class="text-xs uppercase tracking-widest text-slate-400 font-bold">Hasil Evaluasi Ujian</p>
+          <p class="text-xs uppercase tracking-widest text-slate-400 font-bold">Hasil Evaluasi Ujian (Bab 1 &amp; Bab 2)</p>
           <h2 id="result-student-name" class="text-xl font-bold mt-1">Peserta Ujian</h2>
           <div class="mt-4 inline-flex flex-col items-center justify-center bg-slate-800 border border-slate-700 rounded-2xl px-8 py-5">
             <span class="text-xs text-slate-400 font-semibold uppercase">Skor Akhir</span>
             <span id="final-score" class="text-5xl font-black text-emerald-400 mt-1">0</span>
-            <span class="text-xs text-slate-400 mt-1">Skala 0 – 100</span>
+            <span class="text-xs text-slate-400 mt-1">Skala 0 – 100 (Dari 50 Soal)</span>
           </div>
         </div>
 
@@ -243,12 +243,12 @@
 
         <div class="p-4 bg-slate-50 flex flex-wrap items-center justify-between gap-3">
           <div class="flex flex-wrap gap-2">
-            <button onclick="filterReview('all')" class="review-filter-btn px-3.5 py-1.5 rounded-lg text-xs font-bold bg-slate-800 text-white" data-filter="all">Semua Soal (35)</button>
+            <button onclick="filterReview('all')" class="review-filter-btn px-3.5 py-1.5 rounded-lg text-xs font-bold bg-slate-800 text-white" data-filter="all">Semua Soal (50)</button>
             <button onclick="filterReview('wrong')" class="review-filter-btn px-3.5 py-1.5 rounded-lg text-xs font-bold bg-white border border-slate-300 text-slate-700" data-filter="wrong">Hanya yang Salah / Kosong</button>
             <button onclick="filterReview('correct')" class="review-filter-btn px-3.5 py-1.5 rounded-lg text-xs font-bold bg-white border border-slate-300 text-slate-700" data-filter="correct">Hanya yang Benar</button>
           </div>
           <button onclick="location.reload()" class="px-4 py-2 rounded-lg bg-red-700 hover:bg-red-800 text-white text-xs font-bold">
-            🔄 Ulangi Latihan Ujian
+            🔄 Ulangi Simulasi Ujian
           </button>
         </div>
       </div>
@@ -259,11 +259,12 @@
   </div>
 
   <script>
-    // BANK 35 SOAL PILIHAN GANDA DARI CATATAN BAB 1 PENDIDIKAN PANCASILA
+    // BANK 50 SOAL PILIHAN GANDA (25 SOAL BAB 1 + 25 SOAL BAB 2)
     const RAW_QUESTIONS = [
+      // ==================== BAGIAN 1: 25 SOAL BAB 1 (MENJIWAI PANCASILA) ====================
       {
-        category: "Meja Statis & Leitstar Dinamis",
-        question: "Dalam pidatonya mengenai Pancasila sebagai dasar negara, Sukarno mengibaratkan Pancasila memiliki fungsi ganda sebagai 'meja statis' sekaligus 'leitstar dinamis'. Makna Pancasila sebagai 'meja statis' adalah...",
+        category: "Bab 1 • Meja Statis & Leitstar Dinamis",
+        question: "Sukarno mengibaratkan Pancasila memiliki fungsi ganda sebagai 'meja statis' sekaligus 'leitstar dinamis'. Makna Pancasila sebagai 'meja statis' adalah...",
         options: [
           "Fondasi dan titik temu tetap yang mempersatukan seluruh keberagaman bangsa tanpa dapat diubah",
           "Bintang penuntun yang terus bergerak fleksibel mengikuti perubahan teknologi global",
@@ -274,8 +275,8 @@
         explanation: "Sebagai 'meja statis', Pancasila adalah fondasi/landasan tetap yang mempersatukan berbagai elemen bangsa yang majemuk dan menjaga negara berdiri kokoh."
       },
       {
-        category: "Meja Statis & Leitstar Dinamis",
-        question: "Istilah 'leitstar dinamis' berasal dari bahasa Jerman 'leitstern' yang berarti bintang penuntun. Dalam kehidupan bernegara, fungsi Pancasila sebagai leitstar dinamis diwujudkan melalui...",
+        category: "Bab 1 • Meja Statis & Leitstar Dinamis",
+        question: "Istilah 'leitstar dinamis' berasal dari bahasa Jerman 'leitstern' yang berarti bintang penuntun. Fungsi Pancasila sebagai leitstar dinamis diwujudkan melalui...",
         options: [
           "Menggerakkan dan menuntun arah bangsa menghadapi tantangan zaman tanpa kehilangan jati diri",
           "Membekukan seluruh tafsir nilai Pancasila agar tidak disesuaikan dengan perkembangan sosial",
@@ -286,7 +287,7 @@
         explanation: "Leitstar dinamis berarti Pancasila bersifat luwes dan adaptif sebagai pedoman arah menuju cita-cita bangsa di tengah perubahan zaman tanpa meninggalkan nilai dasarnya."
       },
       {
-        category: "Unsur & Ciri Ideologi",
+        category: "Bab 1 • Unsur & Ciri Ideologi",
         question: "Menurut Koento Wibisono, sebuah ideologi memuat tiga unsur esensial. Unsur yang merujuk pada keyakinan secara optimistis bahwa suatu konsep atau ajaran pasti menjamin tercapainya tujuan hidup bermasyarakat disebut...",
         options: [
           "Mitos",
@@ -298,7 +299,7 @@
         explanation: "Tiga unsur ideologi menurut Koento Wibisono adalah: (1) Keyakinan (gagasan vital), (2) Mitos (konsep yang diyakini secara optimistis pasti tercapai), dan (3) Loyalitas."
       },
       {
-        category: "Unsur & Ciri Ideologi",
+        category: "Bab 1 • Unsur & Ciri Ideologi",
         question: "Dalam tiga unsur esensial ideologi menurut Koento Wibisono, unsur 'loyalitas' menuntut adanya...",
         options: [
           "Keterlibatan dan kesetiaan optimal dari para pendukung ideologi tersebut",
@@ -310,8 +311,8 @@
         explanation: "Loyalitas berarti setiap ideologi menuntut keterlibatan dan kesetiaan optimal dari para pendukungnya dalam mewujudkan cita-cita bersama."
       },
       {
-        category: "Kedudukan Pancasila",
-        question: "Seluruh peraturan perundang-undangan di Indonesia—mulai dari UUD NRI Tahun 1945 hingga peraturan daerah—wajib bersumber dan tidak boleh bertentangan dengan Pancasila. Hal ini menunjukkan kedudukan Pancasila sebagai...",
+        category: "Bab 1 • Kedudukan Pancasila",
+        question: "Seluruh peraturan perundang-undangan di Indonesia wajib bersumber dan tidak boleh bertentangan dengan Pancasila. Hal ini menunjukkan kedudukan Pancasila sebagai...",
         options: [
           "Dasar Negara (sumber dari segala sumber hukum)",
           "Jiwa dan Kepribadian Bangsa",
@@ -322,7 +323,7 @@
         explanation: "Sebagai Dasar Negara, Pancasila merupakan sumber dari segala sumber hukum negara sehingga semua produk hukum tidak boleh bertentangan dengannya."
       },
       {
-        category: "Kedudukan Pancasila",
+        category: "Bab 1 • Kedudukan Pancasila",
         question: "Ketika Pancasila berperan sebagai kumpulan nilai moral, etika, dan prinsip luhur yang diyakini serta dijadikan pedoman tingkah laku sehari-hari masyarakat Indonesia, maka Pancasila berkedudukan sebagai...",
         options: [
           "Pandangan Hidup Bangsa",
@@ -334,19 +335,7 @@
         explanation: "Sebagai Pandangan Hidup Bangsa, Pancasila berisi nilai moral, etika, dan prinsip luhur yang menjadi pegangan hidup masyarakat Indonesia sehari-hari."
       },
       {
-        category: "Kedudukan Pancasila",
-        question: "Pancasila menjadi identitas sekaligus ciri khas yang membedakan bangsa Indonesia dengan bangsa-bangsa lain di dunia. Pernyataan tersebut menegaskan kedudukan Pancasila sebagai...",
-        options: [
-          "Jiwa dan Kepribadian Bangsa",
-          "Nilai Instrumental Negara",
-          "Alat Kekuasaan Pemerintah",
-          "Ideologi Tertutup"
-        ],
-        answer: 0,
-        explanation: "Kedudukan Pancasila sebagai Jiwa dan Kepribadian Bangsa berfungsi memberikan identitas atau ciri khas yang membedakan bangsa Indonesia dari bangsa lain."
-      },
-      {
-        category: "Ideologi Terbuka vs Tertutup",
+        category: "Bab 1 • Ideologi Terbuka vs Tertutup",
         question: "Perbedaan paling mendasar antara ideologi terbuka (seperti Pancasila) dan ideologi tertutup terletak pada...",
         options: [
           "Asal-usul nilai yang digali dari kekayaan moral/budaya masyarakat sendiri vs dipaksakan oleh sekelompok penguasa",
@@ -358,19 +347,7 @@
         explanation: "Ideologi terbuka digali dari nilai moral dan budaya masyarakat sendiri sehingga tidak dipaksakan dari luar, sedangkan ideologi tertutup bersifat kaku dan diciptakan oleh sekelompok penguasa."
       },
       {
-        category: "Ideologi Terbuka",
-        question: "Perhatikan pernyataan berikut:\n1) Nilai-nilainya digali dari budaya dan moral masyarakat sendiri.\n2) Bersifat mutlak dan tidak memberi ruang pengembangan nilai.\n3) Menghargai perbedaan pandangan serta menjunjung tinggi HAM.\n4) Menuntut penerimaan secara buta tanpa kebebasan bertanggung jawab.\n\nCiri-ciri ideologi terbuka ditunjukkan oleh nomor...",
-        options: [
-          "1 dan 3",
-          "1 dan 2",
-          "2 dan 4",
-          "3 dan 4"
-        ],
-        answer: 0,
-        explanation: "Ciri ideologi terbuka antara lain berasal dari nilai masyarakat sendiri, menghargai perbedaan dan HAM, tidak memaksa secara buta, serta bersifat dinamis."
-      },
-      {
-        category: "Tingkatan Nilai Pancasila",
+        category: "Bab 1 • Tingkatan Nilai Pancasila",
         question: "Dalam tiga tingkatan nilai Pancasila sebagai ideologi terbuka, hakikat kelima sila Pancasila yang bersifat tetap, universal, dan tidak dapat diubah disebut...",
         options: [
           "Nilai Dasar",
@@ -382,7 +359,7 @@
         explanation: "Nilai Dasar adalah hakikat kelima sila Pancasila yang bersifat tetap dan tidak berubah."
       },
       {
-        category: "Tingkatan Nilai Pancasila",
+        category: "Bab 1 • Tingkatan Nilai Pancasila",
         question: "Pemerintah menerbitkan Undang-Undang tentang Sistem Pendidikan Nasional serta berbagai peraturan pelaksanaannya sebagai penjabaran amanat Pancasila. Dalam tingkatan nilai Pancasila, peraturan perundang-undangan tersebut termasuk ke dalam...",
         options: [
           "Nilai Instrumental",
@@ -394,7 +371,7 @@
         explanation: "Nilai Instrumental merupakan penjabaran dari nilai dasar berupa arahan, kebijakan, peraturan perundang-undangan (UUD 1945, UU), dan lembaga pelaksana."
       },
       {
-        category: "Tingkatan Nilai Pancasila",
+        category: "Bab 1 • Tingkatan Nilai Pancasila",
         question: "Warga sekolah membiasakan budaya musyawarah mufakat saat memilih ketua OSIS dan saling membantu teman yang terkena musibah. Contoh perilaku nyata sehari-hari tersebut merupakan wujud dari...",
         options: [
           "Nilai Praksis",
@@ -406,7 +383,7 @@
         explanation: "Nilai Praksis adalah realisasi atau wujud nyata dari nilai instrumental dalam kehidupan sehari-hari yang selalu berkembang sesuai situasi."
       },
       {
-        category: "Dimensi Ideologi Terbuka",
+        category: "Bab 1 • Dimensi Ideologi Terbuka",
         question: "Pancasila memiliki tiga dimensi sebagai ideologi terbuka. Dimensi yang menegaskan bahwa nilai-nilai dasar Pancasila mampu menggugah harapan, optimisme, dan cita-cita luhur masyarakat adalah...",
         options: [
           "Dimensi Idealisme",
@@ -418,7 +395,7 @@
         explanation: "Dimensi Idealisme menunjukkan bahwa nilai-nilai dasar Pancasila mengandung cita-cita luhur yang membangkitkan harapan dan optimisme masyarakat."
       },
       {
-        category: "Dimensi Ideologi Terbuka",
+        category: "Bab 1 • Dimensi Ideologi Terbuka",
         question: "Agar nilai-nilai dasar Pancasila dapat dilaksanakan secara nyata dalam kehidupan kenegaraan, nilai tersebut dijabarkan ke dalam sistem hukum dan peraturan perundang-undangan. Hal ini mencerminkan...",
         options: [
           "Dimensi Normatif",
@@ -430,7 +407,7 @@
         explanation: "Dimensi Normatif adalah penjabaran nilai-nilai dasar Pancasila ke dalam sistem norma kenegaraan (hukum/peraturan) agar dapat dilaksanakan."
       },
       {
-        category: "Dimensi Ideologi Terbuka",
+        category: "Bab 1 • Dimensi Ideologi Terbuka",
         question: "Dimensi Realitas pada Pancasila sebagai ideologi terbuka memiliki makna bahwa...",
         options: [
           "Pancasila berakar pada nilai-nilai nyata yang hidup di tengah masyarakat dan mampu beradaptasi dengan perkembangan zaman",
@@ -442,7 +419,7 @@
         explanation: "Dimensi Realitas mencerminkan kemampuan ideologi untuk berakar pada nilai-nilai nyata yang hidup dan berkembang di tengah masyarakat."
       },
       {
-        category: "Kesatuan Antarsila",
+        category: "Bab 1 • Kesatuan Antarsila",
         question: "Pelafalan resmi kelima sila Pancasila dalam upacara dan dokumen kenegaraan diatur secara formal dalam...",
         options: [
           "Inpres No. 12 Tahun 1968",
@@ -451,10 +428,10 @@
           "UU No. 24 Tahun 2009"
         ],
         answer: 0,
-        explanation: "Sesuai catatan Bab 1, pelafalan resmi kelima sila Pancasila diatur dalam Instruksi Presiden (Inpres) No. 12 Tahun 1968."
+        explanation: "Pelafalan resmi kelima sila Pancasila diatur dalam Instruksi Presiden (Inpres) No. 12 Tahun 1968."
       },
       {
-        category: "Keterkaitan Antarsila",
+        category: "Bab 1 • Keterkaitan Antarsila",
         question: "Dalam buku 'Uraian Pancasila' (1984), Mohammad Hatta menjelaskan keterhubungan antarsila Pancasila, yaitu...",
         options: [
           "Sila pertama memimpin dan menjiwai sila ke-2 sampai ke-5, sedangkan pengamalan sila ke-2 sampai ke-5 merupakan wujud ketakwaan kepada Tuhan",
@@ -466,8 +443,8 @@
         explanation: "Mohammad Hatta menegaskan sila pertama memimpin dan menjiwai sila ke-2 hingga ke-5, dan pengamalan sila ke-2 hingga ke-5 merupakan wujud nyata keimanan kepada Tuhan."
       },
       {
-        category: "Keterkaitan Antarsila",
-        question: "Keterkaitan antara Sila ke-2 (Kemanusiaan yang Adil dan Beradab) dan Sila ke-3 (Persatuan Indonesia) sebagaimana disampaikan Sukarno pada 1 Juni 1945 mengajarkan bahwa...",
+        category: "Bab 1 • Keterkaitan Antarsila",
+        question: "Keterkaitan antara Sila ke-2 dan Sila ke-3 sebagaimana disampaikan Sukarno pada 1 Juni 1945 mengajarkan bahwa...",
         options: [
           "Bangsa Indonesia menjaga keseimbangan antara menjadi bagian umat manusia global dan mencintai tanah air tanpa merasa lebih tinggi dari bangsa lain",
           "Bangsa Indonesia harus menutup diri dari pergaulan internasional demi menjaga kemurnian budaya",
@@ -478,8 +455,8 @@
         explanation: "Keterkaitan Sila 2 dan 3 adalah keseimbangan antara kemanusiaan universal (global) dan kebangsaan Indonesia (nasional) dengan hidup setara secara harmonis."
       },
       {
-        category: "Keterkaitan Antarsila",
-        question: "Keterhubungan antara Sila ke-3 (Persatuan Indonesia) dan Sila ke-4 (Kerakyatan...) mengandung prinsip kebangsaan yang demokratis, yakni negara Indonesia didirikan dengan semangat...",
+        category: "Bab 1 • Keterkaitan Antarsila",
+        question: "Keterhubungan antara Sila ke-3 dan Sila ke-4 mengandung prinsip kebangsaan yang demokratis, yakni negara Indonesia didirikan dengan semangat...",
         options: [
           "'Semua buat semua', bukan untuk satu orang atau satu golongan saja serta menjunjung HAM",
           "'Satu golongan untuk semua', di mana kelompok mayoritas menentukan seluruh aturan tanpa musyawarah",
@@ -490,19 +467,7 @@
         explanation: "Keterkaitan Sila 3 dan 4 menegaskan bahwa kebangsaan Indonesia dilandasi kedaulatan rakyat ('semua buat semua'), bukan untuk satu orang atau satu golongan."
       },
       {
-        category: "Keterkaitan Antarsila",
-        question: "Hubungan antara Sila ke-4 dan Sila ke-5 Pancasila menekankan bahwa demokrasi di Indonesia tidak berhenti pada pemilu dan kebebasan berpendapat, tetapi juga harus mewujudkan...",
-        options: [
-          "Kesetaraan sosial-ekonomi dan kesejahteraan bagi seluruh rakyat Indonesia",
-          "Kebebasan pasar mutlak tanpa campur tangan negara",
-          "Pemusatan pembangunan ekonomi hanya di pulau-pulau berpenduduk padat",
-          "Dominasi partai politik pemenang pemilu dalam pembagian sumber daya"
-        ],
-        answer: 0,
-        explanation: "Keterkaitan Sila 4 dan 5 menuntut demokrasi politik sekaligus demokrasi ekonomi untuk mewujudkan kesetaraan sosial-ekonomi dan kesejahteraan rakyat."
-      },
-      {
-        category: "Makna Sila ke-1",
+        category: "Bab 1 • Makna Sila Pancasila",
         question: "Dalam perspektif Sila pertama 'Ketuhanan Yang Maha Esa', negara Indonesia memiliki karakteristik khas, yaitu...",
         options: [
           "Bukan negara agama dan bukan negara sekuler, melainkan negara yang berketuhanan",
@@ -514,20 +479,8 @@
         explanation: "Indonesia bukan negara agama dan bukan negara sekuler, melainkan negara yang berketuhanan di mana nilai ketuhanan menjadi roh kehidupan bernegara."
       },
       {
-        category: "Makna Sila ke-1",
-        question: "Jaminan negara atas berdasarnya negara pada Ketuhanan Yang Maha Esa serta kebebasan setiap penduduk untuk memeluk agama dan beribadat menurut agama dan kepercayaannya diatur dalam UUD NRI Tahun 1945...",
-        options: [
-          "Pasal 29 ayat (1) dan (2)",
-          "Pasal 27 ayat (1) dan (2)",
-          "Pasal 31 ayat (1) dan (2)",
-          "Pasal 33 ayat (1) dan (2)"
-        ],
-        answer: 0,
-        explanation: "Pasal 29 ayat (1) dan (2) UUD NRI Tahun 1945 menjamin dasar Ketuhanan Yang Maha Esa dan kemerdekaan penduduk dalam memeluk agama serta beribadat."
-      },
-      {
-        category: "Makna Sila ke-2",
-        question: "Pada Sila kedua 'Kemanusiaan yang Adil dan Beradab', kata 'adil' dan 'beradab' memiliki makna spesifik. Arti kata 'beradab' adalah...",
+        category: "Bab 1 • Makna Sila Pancasila",
+        question: "Pada Sila kedua 'Kemanusiaan yang Adil dan Beradab', arti kata 'beradab' adalah...",
         options: [
           "Sikap hidup yang dilandasi nilai budaya, norma sosial, dan kesusilaan/moral",
           "Keputusan yang diambil semata-mata berdasarkan keinginan penguasa",
@@ -538,19 +491,7 @@
         explanation: "'Adil' berarti didasarkan pada ukuran objektif (tidak sewenang-wenang), sedangkan 'beradab' (berbudaya) berarti dilandasi nilai budaya, norma sosial, dan kesusilaan/moral."
       },
       {
-        category: "Makna Sila ke-3",
-        question: "Pengamalan Sila ketiga 'Persatuan Indonesia' tidak hanya diwujudkan dengan melestarikan keberagaman budaya dan tradisi, tetapi juga mencakup tanggung jawab terhadap alam, yaitu...",
-        options: [
-          "Menjaga kelestarian lingkungan alam (flora dan fauna) bagi generasi masa depan",
-          "Mengeksploitasi seluruh hutan demi meningkatkan pendapatan jangka pendek",
-          "Mengganti tanaman lokal dengan tanaman impor di seluruh kawasan konservasi",
-          "Membatasi akses masyarakat adat terhadap wilayah hutan lindung"
-        ],
-        answer: 0,
-        explanation: "Makna Sila ke-3 mengajarkan cinta tanah air (patriotisme dan nasionalisme), termasuk menjaga kelestarian lingkungan alam (flora dan fauna) untuk generasi mendatang."
-      },
-      {
-        category: "Makna Sila ke-4",
+        category: "Bab 1 • Makna Sila Pancasila",
         question: "Menurut Mohammad Hatta, demokrasi Indonesia yang berlandaskan Sila keempat Pancasila berjalan di atas enam nilai luhur, yaitu...",
         options: [
           "Kebenaran, keadilan, kebaikan, kejujuran, kesucian, dan keindahan",
@@ -562,80 +503,20 @@
         explanation: "Mohammad Hatta menyebutkan bahwa demokrasi Indonesia berjalan di atas kebenaran, keadilan, kebaikan, kejujuran, kesucian, dan keindahan."
       },
       {
-        category: "Makna Sila ke-4",
-        question: "Implementasi Sila keempat Pancasila menjamin hak asasi warga negara dalam kemerdekaan berserikat, berkumpul, dan mengeluarkan pikiran dengan lisan maupun tulisan yang tertuang dalam UUD NRI Tahun 1945...",
+        category: "Bab 1 • Pancasila dalam Tindakan",
+        question: "Dalam pidatonya di Kongres Rakyat Jawa Timur pada 24 September 1955, Sukarno menegaskan bahwa dirinya bukanlah 'pencipta' Pancasila, melainkan...",
         options: [
-          "Pasal 28",
-          "Pasal 29",
-          "Pasal 30",
-          "Pasal 34"
-        ],
-        answer: 0,
-        explanation: "Pasal 28 UUD NRI Tahun 1945 menjamin kemerdekaan berserikat dan berkumpul serta mengeluarkan pikiran dengan lisan dan tulisan."
-      },
-      {
-        category: "Makna Sila ke-5",
-        question: "Selain menjadi dasar negara, Sila kelima 'Keadilan Sosial bagi Seluruh Rakyat Indonesia' juga merupakan cita-cita dan tujuan negara yang tercantum dalam Pembukaan UUD 1945 alinea...",
-        options: [
-          "Keempat",
-          "Pertama",
-          "Kedua",
-          "Ketiga"
-        ],
-        answer: 0,
-        explanation: "Cita-cita mewujudkan keadilan sosial bagi seluruh rakyat Indonesia tercantum dalam Pembukaan UUD 1945 alinea keempat."
-      },
-      {
-        category: "Pancasila dalam Tindakan",
-        question: "Semangat nasionalisme generasi muda sering terlihat saat mendukung tim nasional olahraga sambil menyanyikan lagu bertema Garuda. Pencipta lagu wajib 'Garuda Pancasila' adalah...",
-        options: [
-          "Prohar Sudharnoto",
-          "Wage Rudolf Supratman",
-          "Ismail Marzuki",
-          "Cornel Simanjuntak"
-        ],
-        answer: 0,
-        explanation: "Sesuai catatan Bab 1, lagu 'Garuda Pancasila' diciptakan oleh Prohar Sudharnoto (sedangkan 'Garuda di Dadaku' oleh Netral dan 'Garuda' oleh Cokelat)."
-      },
-      {
-        category: "Pancasila sebagai Perjanjian Luhur",
-        question: "Dalam pidatonya di Kongres Rakyat Jawa Timur pada 24 September 1955, Sukarno menegaskan bahwa dirinya bukanlah 'pencipta' Pancasila. Maksud dari pernyataan Sukarno tersebut adalah...",
-        options: [
-          "Ia hanya menggali kembali nilai-nilai luhur yang sudah tertanam di bumi Indonesia selama ratusan tahun",
-          "Pancasila merupakan hasil terjemahan langsung dari konstitusi negara Eropa",
-          "Pancasila baru diciptakan secara mendadak setelah proklamasi kemerdekaan",
-          "Pancasila merupakan pemikiran pribadi yang hanya berlaku bagi generasi 1945"
+          "Hanya menggali kembali nilai-nilai luhur yang sudah tertanam di bumi Indonesia selama ratusan tahun",
+          "Menerjemahkan secara langsung konstitusi negara-negara Eropa",
+          "Menciptakan Pancasila secara mendadak setelah proklamasi kemerdekaan",
+          "Menyusun aturan yang hanya berlaku bagi generasi 1945"
         ],
         answer: 0,
         explanation: "Sukarno menegaskan bahwa ia bukan pencipta Pancasila, melainkan hanya menggali kembali mutiara nilai luhur yang telah hidup di bumi Indonesia ratusan tahun."
       },
       {
-        category: "Etimologi & Ciri Ideologi",
-        question: "Secara etimologis, kata 'ideologi' berasal dari bahasa Yunani yaitu 'ideos' dan 'logos' yang memiliki arti...",
-        options: [
-          "Pengetahuan tentang ide-ide, keyakinan, gagasan, atau cita-cita",
-          "Ilmu tentang struktur pemerintahan dan pembagian wilayah negara",
-          "Aturan hukum tertulis yang dibuat oleh lembaga legislatif",
-          "Sejarah perjuangan fisik suatu bangsa melawan penjajahan"
-        ],
-        answer: 0,
-        explanation: "Ideologi berasal dari kata 'ideos' (ide) dan 'logos' (pengetahuan), yang berarti ilmu atau pengetahuan tentang ide-ide, keyakinan, dan cita-cita."
-      },
-      {
-        category: "Ciri Umum Ideologi",
-        question: "Berikut ini yang BUKAN termasuk ke dalam enam ciri umum ideologi sebagaimana dibahas dalam Bab 1 adalah...",
-        options: [
-          "Bersifat kaku dan menolak segala bentuk penyesuaian kontekstual",
-          "Memiliki pandangan dunia yang menyeluruh",
-          "Mengandung nilai dan tujuan yang ingin dicapai",
-          "Menjadi pemberi sekaligus pembeda identitas"
-        ],
-        answer: 0,
-        explanation: "Enam ciri umum ideologi adalah: (1) berpandangan dunia menyeluruh, (2) mengandung nilai & tujuan, (3) berpengaruh pada kebijakan publik, (4) pemberi & pembeda identitas, (5) pendorong perubahan sosial, dan (6) bersifat adaptif & kontekstual."
-      },
-      {
-        category: "Unsur Negara",
-        question: "Menurut Miriam Budiardjo, sebuah negara berdiri atas empat unsur utama. Berikut yang termasuk empat unsur negara menurut Miriam Budiardjo adalah...",
+        category: "Bab 1 • Etimologi & Unsur Negara",
+        question: "Menurut Miriam Budiardjo, sebuah negara berdiri atas empat unsur utama, yaitu...",
         options: [
           "Wilayah berbatas, rakyat, pemerintahan berdaulat, dan kemampuan berhubungan dengan negara lain",
           "Presiden, parlemen, partai politik, dan lembaga peradilan",
@@ -646,8 +527,8 @@
         explanation: "Miriam Budiardjo menyebutkan empat unsur negara: wilayah berbatas, rakyat, pemerintahan berdaulat, dan kemampuan mengadakan hubungan dengan negara lain."
       },
       {
-        category: "Visi Indonesia 2045",
-        question: "Dalam proyeksi masa depan menyambut 100 tahun kemerdekaan Indonesia, Visi Indonesia 2045 mengusung empat pilar utama yang dirangkum dalam semboyan...",
+        category: "Bab 1 • Visi Indonesia 2045",
+        question: "Dalam proyeksi masa depan menyambut 100 tahun kemerdekaan Indonesia, Visi Indonesia 2045 mengusung semboyan...",
         options: [
           "Berdaulat, Maju, Adil, dan Makmur",
           "Mandiri, Kuat, Modern, dan Sejahtera",
@@ -655,11 +536,11 @@
           "Merdeka, Berdaya, Lestari, dan Unggul"
         ],
         answer: 0,
-        explanation: "Visi Indonesia 2045 adalah 'Berdaulat, Maju, Adil, dan Makmur' dengan mengandalkan Generasi Emas yang produktif, inovatif, dan berkarakter kuat."
+        explanation: "Visi Indonesia 2045 adalah 'Berdaulat, Maju, Adil, dan Makmur' dengan mengandalkan Generasi Emas."
       },
       {
-        category: "Impian Indonesia 2085",
-        question: "Manakah di antara pernyataan berikut yang termasuk ke dalam target jangka panjang 'Impian Indonesia 2085'?",
+        category: "Bab 1 • Impian Indonesia 2085",
+        question: "Manakah di antara pernyataan berikut yang termasuk target jangka panjang 'Impian Indonesia 2085'?",
         options: [
           "Menjadi pusat pendidikan, teknologi, dan peradaban dunia serta negara bebas korupsi",
           "Membatasi penggunaan teknologi digital agar masyarakat kembali ke pola hidup tradisional",
@@ -667,19 +548,321 @@
           "Mengurangi kerja sama pendidikan dengan negara-negara di kawasan Asia"
         ],
         answer: 0,
-        explanation: "Lima target Impian Indonesia 2085 mencakup: (1) SDM unggul, (2) pusat pendidikan, teknologi, dan peradaban dunia, (3) bebas korupsi, (4) infrastruktur merata, dan (5) negara mandiri paling berpengaruh di Asia."
+        explanation: "Target Impian Indonesia 2085 mencakup SDM unggul, pusat pendidikan/teknologi/peradaban dunia, bebas korupsi, infrastruktur merata, dan negara mandiri paling berpengaruh di Asia."
       },
       {
-        category: "Fungsi Ideologi",
-        question: "Dalam masyarakat Indonesia yang sangat majemuk, Pancasila berfungsi mengatasi konflik dan ketegangan sosial akibat perbedaan pendapat. Hal ini membuktikan bahwa ideologi berperan sebagai...",
+        category: "Bab 1 • Lagu Nasional & Tindakan",
+        question: "Semangat nasionalisme generasi muda sering terlihat saat mendukung tim nasional olahraga sambil menyanyikan lagu bertema Garuda. Pencipta lagu wajib 'Garuda Pancasila' adalah...",
         options: [
-          "Pemersatu bangsa dan kerangka kerja yang mewujudkan kerukunan di tengah keberagaman",
-          "Alat untuk membungkam perbedaan pendapat masyarakat secara paksa",
-          "Instrumen untuk menghapuskan identitas suku dan bahasa daerah",
-          "Pedoman eksklusif yang hanya berlaku bagi aparatur pemerintahan"
+          "Prohar Sudharnoto",
+          "Wage Rudolf Supratman",
+          "Ismail Marzuki",
+          "Cornel Simanjuntak"
         ],
         answer: 0,
-        explanation: "Ideologi negara berfungsi memberikan arah, mewujudkan persatuan di tengah keberagaman melalui sikap saling menghormati, serta mengatasi ketegangan sosial."
+        explanation: "Lagu 'Garuda Pancasila' diciptakan oleh Prohar Sudharnoto (sedangkan 'Garuda di Dadaku' oleh Netral dan 'Garuda' oleh Cokelat)."
+      },
+
+      // ==================== BAGIAN 2: 25 SOAL BAB 2 (DEMOKRASI BERDASARKAN UUD NRI TAHUN 1945) ====================
+      {
+        category: "Bab 2 • Konsep Demokrasi Indonesia",
+        question: "Landasan konstitusional kebebasan berdemokrasi di Indonesia dijamin secara tegas dalam UUD NRI Tahun 1945, khususnya pada...",
+        options: [
+          "Pasal 28, Pasal 28E ayat (3), dan Pembukaan UUD 1945 Alinea IV",
+          "Pasal 30 ayat (1), Pasal 31 ayat (2), dan Pembukaan UUD 1945 Alinea I",
+          "Pasal 33 ayat (3), Pasal 34 ayat (1), dan Pembukaan UUD 1945 Alinea II",
+          "Pasal 17 ayat (2), Pasal 23 ayat (1), dan Pembukaan UUD 1945 Alinea III"
+        ],
+        answer: 0,
+        explanation: "Kebebasan berdemokrasi dijamin dalam Pasal 28 dan Pasal 28E ayat (3) UUD NRI Tahun 1945, serta Pembukaan Alinea IV ('...negara Republik Indonesia yang berkedaulatan rakyat...')."
+      },
+      {
+        category: "Bab 2 • Konsep Demokrasi Indonesia",
+        question: "Menurut Mohammad Hatta, demokrasi asli Indonesia yang mengutamakan musyawarah mufakat telah lama dipraktikkan di desa-desa Nusantara dalam bentuk...",
+        options: [
+          "Rembug desa, kerapatan adat nagari, riungan, dan tudang sipulung",
+          "Voting mayoritas mutlak, oposisi parlemen, dan mosi tidak percaya",
+          "Sistem distrik, referendum nasional, dan dengar pendapat senat",
+          "Monarki konstitusional, dewan bangsawan, dan sidang kerajaan"
+        ],
+        answer: 0,
+        explanation: "Mohammad Hatta menjelaskan bahwa demokrasi asli Indonesia telah hidup di desa-desa seperti rembug desa (Jawa), kerapatan adat nagari (Minangkabau), riungan (Sunda), dan tudang sipulung (Bugis)."
+      },
+      {
+        category: "Bab 2 • 5 Indikator Demokrasi (Affan Gaffar)",
+        question: "Menurut Affan Gaffar, terdapat lima indikator negara demokrasi. Indikator yang menuntut setiap pemegang jabatan publik untuk mempertanggungjawabkan kebijakan serta ucapannya kepada rakyat disebut...",
+        options: [
+          "Akuntabilitas",
+          "Rotasi kekuasaan",
+          "Rekrutmen politik terbuka",
+          "Pemenuhan hak-hak dasar"
+        ],
+        answer: 0,
+        explanation: "Akuntabilitas adalah kewajiban pemegang jabatan untuk mempertanggungjawabkan setiap kebijakan dan ucapannya kepada rakyat."
+      },
+      {
+        category: "Bab 2 • 5 Indikator Demokrasi (Affan Gaffar)",
+        question: "Setiap warga negara yang memenuhi syarat memperoleh kesempatan dan peluang yang sama untuk mengikuti seleksi dan mengisi jabatan publik. Dalam 5 indikator demokrasi Affan Gaffar, prinsip ini dinamakan...",
+        options: [
+          "Rekrutmen politik terbuka",
+          "Rotasi kekuasaan secara damai",
+          "Akuntabilitas birokrasi",
+          "Otonomi daerah luas"
+        ],
+        answer: 0,
+        explanation: "Rekrutmen politik terbuka berarti adanya peluang yang sama bagi setiap warga negara untuk mengisi jabatan publik melalui mekanisme yang terbuka dan adil."
+      },
+      {
+        category: "Bab 2 • Periodisasi Konstitusi (1945–1949)",
+        question: "Pada periode awal pemberlakuan UUD 1945 (18 Agustus 1945 – 27 Desember 1949), Ir. Sukarno menyebut UUD 1945 sebagai 'revolutiegrondwet' yang artinya...",
+        options: [
+          "UUD kilat atau UUD sementara yang disusun dalam suasana revolusi kemerdekaan",
+          "Konstitusi abadi yang tidak boleh diubah sampai kapan pun",
+          "Undang-undang dasar hasil perundingan Konferensi Meja Bundar",
+          "Peraturan pemerintah pengganti undang-undang saat keadaan darurat"
+        ],
+        answer: 0,
+        explanation: "Ir. Sukarno menyebut UUD 1945 periode awal sebagai 'revolutiegrondwet' (UUD kilat/sementara) karena disahkan secara cepat oleh PPKI pada 18 Agustus 1945."
+      },
+      {
+        category: "Bab 2 • Periodisasi Konstitusi (1945–1949)",
+        question: "Pada masa awal kemerdekaan, dikeluarkan Maklumat Wakil Presiden No. X tanggal 16 Oktober 1945 yang berdampak besar pada ketatanegaraan Indonesia, yaitu...",
+        options: [
+          "Memberikan kekuasaan legislatif kepada Komite Nasional Indonesia Pusat (KNIP)",
+          "Mengubah bentuk negara kesatuan menjadi negara serikat (federasi)",
+          "Membubarkan Badan Konstituante dan memberlakukan kembali UUD 1945",
+          "Menetapkan sistem kabinet parlementer di bawah Perdana Menteri"
+        ],
+        answer: 0,
+        explanation: "Maklumat Wapres No. X (16 Oktober 1945) memberikan kekuasaan legislatif kepada KNIP, disusul Maklumat 3 November 1945 yang mendorong pendirian partai-partai politik."
+      },
+      {
+        category: "Bab 2 • Periodisasi Konstitusi (UUD RIS 1949)",
+        question: "Berlakunya Konstitusi RIS (27 Desember 1949 – 17 Agustus 1950) merupakan hasil Konferensi Meja Bundar (KMB) yang mengubah bentuk negara menjadi Serikat (Federasi). Pada masa tersebut, UUD 1945 tetap berlaku terbatas hanya di...",
+        options: [
+          "Negara Bagian Republik Indonesia (Yogyakarta) dengan Presiden Mr. Assaat",
+          "Seluruh wilayah Negara Indonesia Timur dengan ibu kota Makassar",
+          "Wilayah Sumatera Timur dan Kalimantan Barat secara bersamaan",
+          "Daerah Istimewa Surakarta di bawah pemerintahan Perdana Menteri"
+        ],
+        answer: 0,
+        explanation: "Selama masa UUD RIS 1949, UUD 1945 hanya berlaku di Negara Bagian RI (Yogyakarta) dengan pemangku jabatan Presiden Mr. Assaat."
+      },
+      {
+        category: "Bab 2 • Periodisasi Konstitusi (UUDS 1950)",
+        question: "Pada periode berlakunya UUDS 1950 (17 Agustus 1950 – 5 Juli 1959), Indonesia menerapkan sistem pemerintahan parlementer (Demokrasi Liberal). Ciri menonjol sekaligus kelemahan utama praktik demokrasi pada periode ini adalah...",
+        options: [
+          "Seluruh indikator demokrasi berjalan menonjol (Pemilu 1955 & pers bebas), tetapi politik tidak stabil hingga terjadi 7 kali pergantian kabinet",
+          "Tidak pernah dilaksanakan pemilihan umum sama sekali selama sembilan tahun",
+          "Kekuasaan terpusat penuh di tangan Presiden tanpa adanya lembaga parlemen",
+          "Kebebasan pers dan pendirian partai politik dilarang total oleh pemerintah"
+        ],
+        answer: 0,
+        explanation: "Pada masa UUDS 1950 (berdasarkan UU Federal No. 7 Tahun 1950), indikator demokrasi sangat menonjol (Pemilu 1955 demokratis, pers bebas), namun terjadi 7 kali pergantian kabinet dan Konstituante gagal menyusun UUD tetap."
+      },
+      {
+        category: "Bab 2 • Periodisasi Konstitusi (1959–1999)",
+        question: "Kegagalan Badan Konstituante menyusun undang-undang dasar tetap mendorong Presiden Sukarno mengeluarkan Dekrit Presiden 5 Juli 1959 yang berisi...",
+        options: [
+          "Membubarkan Konstituante, memberlakukan kembali UUD 1945, serta membentuk MPRS dan DPAS",
+          "Memberlakukan UUDS 1950 secara permanen dan membubarkan kabinet parlementer",
+          "Membentuk negara serikat dan menyelenggarakan Konferensi Meja Bundar",
+          "Menghapuskan jabatan Wakil Presiden dan mengangkat Presiden seumur hidup melalui pemilu"
+        ],
+        answer: 0,
+        explanation: "Dekrit Presiden 5 Juli 1959 membubarkan Konstituante, memberlakukan kembali UUD 1945 (tidak berlakunya UUDS 1950), serta membentuk MPRS dan DPAS."
+      },
+      {
+        category: "Bab 2 • Periodisasi Konstitusi (Orla & Orba)",
+        question: "Meskipun pada periode 5 Juli 1959 – 19 Oktober 1999 UUD 1945 kembali diberlakukan, praktik demokrasi pada masa Orde Lama dan Orde Baru memiliki kesamaan mendasar, yaitu...",
+        options: [
+          "Kekuasaan terpusat pada Presiden/eksekutif tanpa mekanisme kontrol (checks and balances) yang memadai",
+          "Seringnya terjadi pergantian kabinet setiap beberapa bulan akibat mosi tidak percaya DPR",
+          "Pemilihan Presiden dan Wakil Presiden dilakukan secara langsung oleh rakyat setiap 5 tahun",
+          "MPR berkedudukan sejajar dengan lembaga negara lain dan tidak menjadi lembaga tertinggi"
+        ],
+        answer: 0,
+        explanation: "Pada Orde Lama (Demokrasi Terpimpin) maupun Orde Baru (klaim melaksanakan UUD 1945 secara murni dan konsekuen), kekuasaan tetap terpusat di tangan Presiden/eksekutif."
+      },
+      {
+        category: "Bab 2 • Latar Belakang Amandemen UUD 1945",
+        question: "Salah satu latar belakang utama dilakukannya perubahan (amandemen) UUD NRI Tahun 1945 setelah tuntutan Reformasi 1998 adalah sifat konstitusi sebelum amandemen yang terlalu 'executive heavy', artinya...",
+        options: [
+          "Kekuasaan eksekutif (Presiden) terlalu besar dan memiliki kewenangan luas mengatur hal penting dengan UU",
+          "Kekuasaan lembaga yudikatif mendominasi seluruh kebijakan anggaran pemerintah",
+          "Dewan Perwakilan Rakyat memiliki hak mutlak memberhentikan Presiden tanpa proses hukum",
+          "Pemerintah daerah memiliki otonomi penuh di luar kendali pemerintah pusat"
+        ],
+        answer: 0,
+        explanation: "Sebelum amandemen, UUD 1945 bersifat executive heavy (kekuasaan Presiden terlalu besar), kekuasaan tertinggi bertumpu pada MPR tanpa checks and balances, serta banyak pasal multitafsir."
+      },
+      {
+        category: "Bab 2 • Dampak Amandemen UUD 1945",
+        question: "Setelah amandemen UUD NRI Tahun 1945, ketentuan Pasal 1 ayat (2) mengalami perubahan mendasar yang berdampak bagi warga negara, yaitu kedaulatan rakyat bergeser dari...",
+        options: [
+          "Subjektif (dilakukan sepenuhnya oleh MPR) menjadi objektif (dilaksanakan menurut Undang-Undang Dasar)",
+          "Objektif (dilaksanakan menurut UUD) menjadi subjektif (diserahkan penuh kepada Presiden)",
+          "Kedaulatan rakyat menjadi kedaulatan negara di tangan lembaga tertinggi",
+          "Pemilihan langsung oleh rakyat menjadi pemilihan melalui utusan golongan"
+        ],
+        answer: 0,
+        explanation: "Amandemen mengubah kedaulatan rakyat dari subjektif (dilakukan sepenuhnya oleh MPR) menjadi objektif (berada di tangan rakyat dan dilaksanakan menurut UUD – Pasal 1 ayat 2)."
+      },
+      {
+        category: "Bab 2 • Dampak Amandemen UUD 1945",
+        question: "Berikut ini yang merupakan dampak penting amandemen UUD NRI Tahun 1945 terhadap struktur kelembagaan negara adalah...",
+        options: [
+          "Tidak ada lagi istilah 'lembaga tertinggi negara' serta terciptanya mekanisme saling mengawasi dan mengimbangi (checks and balances)",
+          "MPR kembali ditetapkan sebagai lembaga tertinggi negara yang mengangkat Presiden seumur hidup",
+          "Pemilihan anggota DPR dan DPD diserahkan sepenuhnya kepada kewenangan Presiden",
+          "Penegasan bahwa Indonesia adalah negara kekuasaan (machtsstaat)"
+        ],
+        answer: 0,
+        explanation: "Dampak amandemen antara lain: Indonesia ditegaskan sebagai negara hukum (Pasal 1 ayat 3), tidak ada lagi 'lembaga tertinggi negara', terciptanya checks and balances, dan pemilu langsung."
+      },
+      {
+        category: "Bab 2 • Prosedur Perubahan UUD (Pasal 37)",
+        question: "Berdasarkan Pasal 37 UUD NRI Tahun 1945, syarat sahnya pengajuan usul perubahan pasal-pasal UUD serta kuorum kehadiran sidang MPR adalah...",
+        options: [
+          "Diusulkan sekurang-kurangnya 1/3 jumlah anggota MPR dan sidang dihadiri sekurang-kurangnya 2/3 jumlah anggota MPR",
+          "Diusulkan sekurang-kurangnya 1/2 jumlah anggota MPR dan sidang dihadiri sekurang-kurangnya 3/4 jumlah anggota MPR",
+          "Diusulkan oleh Presiden secara langsung dan disetujui oleh 1/3 anggota DPR",
+          "Diusulkan sekurang-kurangnya 2/3 anggota DPD dan dihadiri oleh 50% + 1 anggota MPR"
+        ],
+        answer: 0,
+        explanation: "Pasal 37 UUD NRI Tahun 1945 menetapkan: usul diajukan minimal 1/3 anggota MPR, sidang dihadiri minimal 2/3 anggota MPR, dan putusan disetujui minimal 50% + 1 dari seluruh anggota MPR."
+      },
+      {
+        category: "Bab 2 • 5 Kesepakatan Dasar MPR",
+        question: "Dalam proses amandemen UUD NRI Tahun 1945 (1999–2002), MPR menyepakati lima kesepakatan dasar. Salah satunya adalah perubahan dilakukan secara 'adendum', yang berarti...",
+        options: [
+          "Naskah asli UUD 1945 tetap dipertahankan, sedangkan naskah perubahannya diletakkan melekat pada naskah asli",
+          "Naskah asli UUD 1945 dihapuskan seluruhnya dan diganti dengan konstitusi baru",
+          "Penjelasan UUD 1945 diperluas menjadi bab tersendiri di bagian akhir konstitusi",
+          "Bentuk negara kesatuan dapat diubah apabila disetujui oleh referendum nasional"
+        ],
+        answer: 0,
+        explanation: "Lima kesepakatan dasar MPR: (1) Tidak mengubah Pembukaan UUD 1945, (2) Mempertahankan bentuk NKRI, (3) Mempertegas sistem presidensial, (4) Penjelasan UUD 1945 ditiadakan (dimasukkan ke pasal), dan (5) Perubahan secara adendum."
+      },
+      {
+        category: "Bab 2 • Hasil Amandemen (1999–2002)",
+        question: "Pembatasan masa jabatan Presiden dan Wakil Presiden maksimal dua periode (Pasal 7) serta peralihan kekuasaan membentuk undang-undang dari Presiden ke DPR (Pasal 20) merupakan fokus utama dari...",
+        options: [
+          "Perubahan Pertama UUD NRI Tahun 1945 (Sidang Umum MPR, 14–21 Oktober 1999)",
+          "Perubahan Kedua UUD NRI Tahun 1945 (Sidang Tahunan MPR, 2000)",
+          "Perubahan Ketiga UUD NRI Tahun 1945 (Sidang Tahunan MPR, 1–9 November 2001)",
+          "Perubahan Keempat UUD NRI Tahun 1945 (Sidang Tahunan MPR, 1–12 Agustus 2002)"
+        ],
+        answer: 0,
+        explanation: "Perubahan Pertama (14–21 Okt 1999) meliputi 9 pasal & 13 ayat dengan fokus membatasi masa jabatan Presiden (Pasal 7) dan memberdayakan DPR dalam pembentukan UU (Pasal 20)."
+      },
+      {
+        category: "Bab 2 • Hasil Amandemen (1999–2002)",
+        question: "Pembentukan lembaga negara baru yaitu Dewan Perwakilan Daerah (DPD), Mahkamah Konstitusi (MK), dan Komisi Yudisial (KY) ditetapkan dalam...",
+        options: [
+          "Perubahan Ketiga UUD NRI Tahun 1945 (1–9 November 2001)",
+          "Perubahan Pertama UUD NRI Tahun 1945 (14–21 Oktober 1999)",
+          "Perubahan Kedua UUD NRI Tahun 1945 (Tahun 2000)",
+          "Perubahan Keempat UUD NRI Tahun 1945 (1–12 Agustus 2002)"
+        ],
+        answer: 0,
+        explanation: "Perubahan Ketiga (1–9 Nov 2001) mengatur Bentuk & Kedaulatan, pemilihan Presiden & Wapres langsung, serta pembentukan DPD, Mahkamah Konstitusi (MK), dan Komisi Yudisial (KY)."
+      },
+      {
+        category: "Bab 2 • Hasil Amandemen (1999–2002)",
+        question: "Penghapusan Dewan Pertimbangan Agung (DPA), pembentukan Dewan Pertimbangan Presiden, pengaturan Bank Sentral, serta penetapan anggaran pendidikan minimal 20% merupakan hasil dari...",
+        options: [
+          "Perubahan Keempat UUD NRI Tahun 1945 (1–12 Agustus 2002)",
+          "Perubahan Pertama UUD NRI Tahun 1945 (14–21 Oktober 1999)",
+          "Perubahan Kedua UUD NRI Tahun 1945 (Tahun 2000)",
+          "Perubahan Ketiga UUD NRI Tahun 1945 (1–9 November 2001)"
+        ],
+        answer: 0,
+        explanation: "Perubahan Keempat (1–12 Agt 2002) meliputi penghapusan DPA, pembentukan Dewan Pertimbangan Presiden, Bank Sentral, anggaran pendidikan minimal 20%, sistem jaminan sosial, serta aturan perubahan UUD."
+      },
+      {
+        category: "Bab 2 • Karakteristik & Alur Bernalar Kritis",
+        question: "Dalam Profil Pelajar Pancasila, kemampuan bernalar kritis sangat dibutuhkan untuk menghadapi era keterbukaan informasi. Urutan alur bernalar kritis yang tepat adalah...",
+        options: [
+          "Memperoleh dan memproses informasi/gagasan → Menganalisis dan mengevaluasi penalaran → Merefleksi pemikiran dan proses berpikir → Mengambil keputusan",
+          "Mengambil keputusan → Menyebarkan informasi → Menganalisis penalaran → Merefleksi pemikiran",
+          "Merefleksi pemikiran → Mengambil keputusan → Memperoleh informasi → Mengevaluasi penalaran",
+          "Menganalisis penalaran → Mengambil keputusan → Memproses informasi → Merefleksi hasil"
+        ],
+        answer: 0,
+        explanation: "Alur bernalar kritis dimulai dari: (1) Memperoleh & memproses informasi/gagasan, (2) Menganalisis & mengevaluasi penalaran, (3) Merefleksi pemikiran & proses berpikir, hingga (4) Mengambil keputusan."
+      },
+      {
+        category: "Bab 2 • 10 Pilar Demokrasi (Ahmad Sanusi)",
+        question: "Ahmad Sanusi (2006) merumuskan Sepuluh Pilar Demokrasi Konstitusional Indonesia berdasarkan Pancasila dan UUD NRI Tahun 1945. Berikut ini yang BUKAN termasuk ke dalam 10 pilar tersebut adalah...",
+        options: [
+          "Demokrasi dengan sentralisasi kekuasaan penuh di pemerintah pusat",
+          "Demokrasi yang Berketuhanan Yang Maha Esa dan dengan kecerdasan",
+          "Demokrasi dengan pemisahan kekuasaan negara dan pengadilan yang merdeka",
+          "Demokrasi dengan otonomi daerah, kemakmuran, dan berkeadilan sosial"
+        ],
+        answer: 0,
+        explanation: "Salah satu dari 10 pilar demokrasi Ahmad Sanusi justru 'Demokrasi dengan otonomi daerah' (bukan sentralisasi penuh), di samping ketuhanan, kecerdasan, kedaulatan rakyat, rule of law, pemisahan kekuasaan, HAM, pengadilan merdeka, kemakmuran, dan keadilan sosial."
+      },
+      {
+        category: "Bab 2 • Perilaku Demokratis di Era Digital",
+        question: "Di era keterbukaan informasi, warga negara berhak menyampaikan kritik maupun aspirasi melalui media kreatif seperti meme atau mural. Agar tetap mencerminkan perilaku demokratis yang santun, penyampaian kritik tersebut harus...",
+        options: [
+          "Didukung argumen kuat, bahasa santun, bersifat mengedukasi, tidak menyerang pribadi, dan menjaga persatuan",
+          "Bebas menggunakan ujaran kebencian dan fitnah demi menarik perhatian warganet",
+          "Disampaikan secara anonim dengan menyebarkan informasi yang belum terverifikasi",
+          "Menyerang fisik dan kehormatan keluarga pihak yang dikritik agar segera ditanggapi"
+        ],
+        answer: 0,
+        explanation: "Kebebasan berpendapat yang santun melalui meme atau mural harus menggunakan argumen kuat, bahasa santun, mengedukasi, tidak menyerang pribadi, serta menjaga persatuan."
+      },
+      {
+        category: "Bab 2 • HAM dalam UUD 1945 (Pasal 28C)",
+        question: "Setiap orang berhak mengembangkan diri melalui pemenuhan kebutuhan dasarnya, berhak mendapat pendidikan, dan memperoleh manfaat dari ilmu pengetahuan dan teknologi, seni, dan budaya demi meningkatkan kualitas hidupnya. Ketentuan HAM ini diatur dalam UUD NRI Tahun 1945...",
+        options: [
+          "Pasal 28C ayat (1)",
+          "Pasal 28A",
+          "Pasal 28B ayat (2)",
+          "Pasal 28G ayat (2)"
+        ],
+        answer: 0,
+        explanation: "Pasal 28C ayat (1) mengatur hak mengembangkan diri melalui pemenuhan kebutuhan dasar, pendidikan, serta manfaat iptek, seni, dan budaya."
+      },
+      {
+        category: "Bab 2 • HAM dalam UUD 1945 (Pasal 28D)",
+        question: "Hak setiap warga negara untuk memperoleh kesempatan yang sama dalam pemerintahan serta pengakuan, jaminan, perlindungan, dan kepastian hukum yang adil dijamin dalam UUD NRI Tahun 1945...",
+        options: [
+          "Pasal 28D ayat (1) dan ayat (3)",
+          "Pasal 28E ayat (1) dan ayat (2)",
+          "Pasal 28F",
+          "Pasal 28H ayat (4)"
+        ],
+        answer: 0,
+        explanation: "Pasal 28D mengatur hak atas kepastian hukum yang adil (ayat 1), imbalan kerja layak (ayat 2), kesempatan sama dalam pemerintahan (ayat 3), dan status kewarganegaraan (ayat 4)."
+      },
+      {
+        category: "Bab 2 • HAM dalam UUD 1945 (Pasal 28F)",
+        question: "Di era keterbukaan informasi, setiap orang berhak berkomunikasi dan memperoleh informasi, serta berhak mencari, memperoleh, memiliki, menyimpan, mengolah, dan menyampaikan informasi menggunakan segala jenis saluran yang tersedia. Hak konstitusional ini tercantum dalam...",
+        options: [
+          "Pasal 28F UUD NRI Tahun 1945",
+          "Pasal 28A UUD NRI Tahun 1945",
+          "Pasal 28B UUD NRI Tahun 1945",
+          "Pasal 28G UUD NRI Tahun 1945"
+        ],
+        answer: 0,
+        explanation: "Pasal 28F UUD NRI Tahun 1945 mengatur hak berkomunikasi serta mencari, memperoleh, memiliki, menyimpan, mengolah, dan menyampaikan informasi."
+      },
+      {
+        category: "Bab 2 • HAM dalam UUD 1945 (Pasal 28H)",
+        question: "Pasal 28H UUD NRI Tahun 1945 mengatur hak kesejahteraan dan jaminan sosial, salah satunya pada ayat (4) yang menegaskan bahwa setiap orang berhak...",
+        options: [
+          "Mempunyai hak milik pribadi dan hak milik tersebut tidak boleh diambil alih secara sewenang-wenang oleh siapa pun",
+          "Memperoleh suaka politik dari negara lain apabila mendapat ancaman penyiksaan",
+          "Membentuk keluarga dan melanjutkan keturunan melalui perkawinan yang sah",
+          "Memilih kewarganegaraan dan tempat tinggal di wilayah negara serta berhak kembali"
+        ],
+        answer: 0,
+        explanation: "Pasal 28H ayat (4) menegaskan bahwa setiap orang berhak mempunyai hak milik pribadi dan hak milik tersebut tidak boleh diambil alih secara sewenang-wenang oleh siapa pun."
       }
     ];
 
@@ -688,7 +871,7 @@
     let currentIndex = 0;
     let userAnswers = [];
     let flaggedQuestions = [];
-    let timeRemaining = 40 * 60; // 40 menit = 2400 detik
+    let timeRemaining = 60 * 60; // 60 menit (1 jam) = 3600 detik
     let timerInterval = null;
     let examActive = false;
     let examFinished = false;
@@ -737,7 +920,6 @@
         playBeep();
         alarmInterval = setInterval(playBeep, 650);
       } catch (e) {
-        // Fallback getar jika audio diblokir browser
         if (navigator.vibrate) {
           navigator.vibrate([500, 200, 500, 200, 500]);
         }
@@ -812,7 +994,6 @@
       if (!examActive || examFinished) return;
 
       const now = Date.now();
-      // Debounce 1.5 detik agar tidak terhitung ganda dari satu aksi keluar bersamaan
       if (now - lastViolationTime < 1500) return;
       lastViolationTime = now;
 
@@ -827,7 +1008,6 @@
       startAlarmSound();
 
       if (violationCount > MAX_VIOLATIONS) {
-        // BLOKIR UJIAN
         examActive = false;
         examFinished = true;
         clearInterval(timerInterval);
@@ -838,10 +1018,8 @@
         logList.innerHTML = violationLogs.map((log) => `<li>${log}</li>`).join('');
         document.getElementById('blocked-screen').classList.remove('hidden');
 
-        // Bunyikan alarm 4 detik lalu matikan agar tidak terus berbunyi selamanya
         setTimeout(() => stopAlarmSound(), 4000);
       } else {
-        // TAMPILKAN PERINGATAN KE-1 ATAU KE-2
         document.getElementById('warning-reason').textContent = reason;
         document.getElementById('warning-counter-text').textContent = `Peringatan ke-${violationCount} dari maksimal ${MAX_VIOLATIONS}`;
         document.getElementById('warning-modal').classList.remove('hidden');
@@ -902,7 +1080,6 @@
       const nameInput = document.getElementById('student-name').value.trim();
       const studentName = nameInput || 'Peserta Ujian';
 
-      // Inisialisasi AudioContext saat klik pertama user
       try {
         audioCtx = new (window.AudioContext || window.webkitAudioContext)();
         if (audioCtx.state === 'suspended') audioCtx.resume();
@@ -929,7 +1106,7 @@
       enterFullscreen();
     });
 
-    // TIMER 40 MENIT
+    // TIMER 60 MENIT (1 JAM)
     function startTimer() {
       updateTimerDisplay();
       timerInterval = setInterval(() => {
@@ -993,7 +1170,6 @@
         container.appendChild(btn);
       });
 
-      // Update tombol navigasi
       document.getElementById('btn-prev').disabled = currentIndex === 0;
       const btnNext = document.getElementById('btn-next');
       const btnSubmitTop = document.getElementById('btn-submit-top');
@@ -1006,7 +1182,6 @@
         btnSubmitTop.classList.add('hidden');
       }
 
-      // Status ragu-ragu
       const btnFlag = document.getElementById('btn-flag');
       if (flaggedQuestions[currentIndex]) {
         btnFlag.classList.add('bg-amber-400', 'text-slate-950');
@@ -1040,7 +1215,7 @@
           styleClass += ' ring-2 ring-red-600 ring-offset-1';
         }
 
-        btn.className = `h-10 rounded-lg border text-xs sm:text-sm transition ${styleClass}`;
+        btn.className = `h-9 rounded-lg border text-xs transition ${styleClass}`;
         btn.addEventListener('click', () => {
           currentIndex = idx;
           renderQuestion();
@@ -1080,10 +1255,9 @@
       const unanswered = userAnswers.filter((a) => a === null).length;
       const msg =
         unanswered > 0
-          ? `Masih ada ${unanswered} soal yang belum dijawab. Yakin ingin mengumpulkan ujian sekarang?`
-          : 'Semua 35 soal sudah terjawab. Kumpulkan jawaban ujian sekarang?';
+          ? `Masih ada ${unanswered} soal dari 50 soal yang belum dijawab. Yakin ingin mengumpulkan ujian sekarang?`
+          : 'Semua 50 soal sudah terjawab. Kumpulkan jawaban ujian sekarang?';
 
-      // Nonaktifkan sejenak deteksi blur saat dialog confirm muncul
       examActive = false;
       const confirmed = window.confirm(msg);
       if (confirmed) {
@@ -1105,7 +1279,7 @@
       exitFullscreenSafe();
 
       if (isTimeUp) {
-        alert('Waktu ujian 40 menit telah habis! Jawaban Anda otomatis dikumpulkan.');
+        alert('Waktu ujian 60 menit (1 jam) telah habis! Jawaban Anda otomatis dikumpulkan.');
       }
 
       let correctCount = 0;
